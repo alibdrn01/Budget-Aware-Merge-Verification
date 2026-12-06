@@ -30,7 +30,7 @@ It only reads archived predictions, gold answers, traces, feature components and
 
 ## Exploratory answer-flip coding
 
-The case-level file `evidence/trace_flip_annotations.csv` records a provisional, AI-assisted first-pass coding of the 22 MultiHopRAG answer-flip cases. `evidence/TRACE_FLIP_CODING_NOTE.md` defines the five labels and documents the selection procedure and limitations. This coding is not independent human annotation and is not a prevalence estimate; the author should review it before describing any labels as human-generated.
+The case-level file `evidence/trace_flip_annotations.csv` records the labels for the 22 MultiHopRAG answer-flip cases, and `evidence/TRACE_FLIP_CODING_NOTE.md` defines the five labels and documents the selection procedure. The labels were assigned by the author, who inspected the archived root-join traces and source excerpts for every case. An initial AI-assisted draft coding (ChatGPT) was used as a starting point; every final label and rationale was checked, and where necessary changed, by the author. These are single-annotator, outcome-selected labels, not independent gold annotation or a prevalence estimate.
 
 ## Re-running the original experiments
 
