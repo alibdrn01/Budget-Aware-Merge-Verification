@@ -1,0 +1,129 @@
+7.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.3s 3 0.00s - to python to disable frozen modules.
+7.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.9s 7 0.00s - to python to disable frozen modules.
+7.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.0s 9 Installing model packages before dataset loading: ['transformers==4.57.3', 'huggingface-hub==0.36.2', 'lm-format-enforcer==0.11.3', 'bitsandbytes>=0.43']
+25.4s 10 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+25.4s 11 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.4s 12 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.4s 13 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+25.4s 14 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.6s 15 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+25.6s 16 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.6s 17 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.6s 18 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+25.6s 19 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.6s 20 
+25.6s 21 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+25.6s 22 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.6s 23 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+25.6s 24 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+25.6s 25 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.
+41.0s 26 MODEL DEPENDENCIES READY: {'transformers': '4.57.3', 'huggingface-hub': '0.36.2', 'lm-format-enforcer': '0.11.3'}
+42.0s 27 Mode: final Output: /kaggle/working/selective_merge_adaptive_dag_v13_1_4/final
+42.7s 28 Cached deterministic generations: 0
+42.7s 29 V12 UNIT PASS: token budgets, quote matching, publisher metadata, answer canonicalisation, verdict consistency, source-aware repair
+42.7s 30 Cached deterministic generations: 6
+42.7s 31 Cached deterministic generations: 8
+42.7s 32 Cached deterministic generations: 8
+42.7s 33 Cached deterministic generations: 8
+42.7s 34 Cached deterministic generations: 9
+42.7s 35 Cached deterministic generations: 14
+42.7s 36 Cached deterministic generations: 17
+42.7s 37 Cached deterministic generations: 24
+42.7s 38 Cached deterministic generations: 27
+42.7s 39 V13 UNIT PASS: planner schema + codes, checklist escalation, replan gate (unknown/citation/noreplan), components
+42.7s 40 Cached deterministic generations: 27
+42.7s 41 Cached deterministic generations: 27
+42.7s 42 Cached deterministic generations: 27
+42.7s 43 Cached deterministic generations: 27
+42.7s 44 Cached deterministic generations: 31
+42.7s 45 V13.1 UNIT PASS: compatibility-disabled schema/prompt, same-join pairing, flag attribution, malformed ablated output
+42.7s 46 Cached deterministic generations: 31
+42.7s 47 Cached deterministic generations: 35
+42.7s 48 Cached deterministic generations: 38
+42.7s 49 Cached deterministic generations: 42
+42.7s 50 Cached deterministic generations: 45
+42.7s 51 Cached deterministic generations: 45
+42.7s 52 Cached deterministic generations: 45
+42.7s 53 Cached deterministic generations: 47
+42.7s 54 Cached deterministic generations: 47
+42.7s 55 V13.1.4 UNIT PASS: incompatible-only recovery (unknown/audit-unknown/retry skipped; incompatible and compatible identical; same joins; suffix parsing)
+42.7s 56 Cached deterministic generations: 47
+42.7s 57 Cached deterministic generations: 47
+42.7s 58 Cached deterministic generations: 47
+42.7s 59 Cached deterministic generations: 47
+42.7s 60 Cached deterministic generations: 47
+42.7s 61 Cached deterministic generations: 47
+42.7s 62 Cached deterministic generations: 47
+42.7s 63 Cached deterministic generations: 47
+42.7s 64 V13.1.3 PASS: source-anchored passage IDs, ID rejection, uncertainty, provisional contradiction, negative claims, truncation, ablation, schema budgets
+42.7s 65 V13.1.1 FIXTURE PASS: checksum, 9 real inputs, source/parent/merge prompt completeness; no semantic claims
+43.7s 66 MultiHopRAG QA fields: ['answer', 'evidence_list', 'query', 'question_type'] | evidence example: {'title': 'The FTX trial is bigger than Sam Bankman-Fried', 'author': 'Elizabeth Lopatto', 'url': 'https://www.theverge.com/2023/9/28/23893269/ftx-sam-bankman-fried-trial-evidence-crypto', 'source': 'The Verge', 'category': 'technology', 'p
+43.7s 67 MultiHopRAG corpus fields: ['author', 'body', 'category', 'published_at', 'source', 'title', 'url']
+43.7s 68 FINAL: development questions skipped (diagnostic completed with V13.1.3).
+44.8s 69 `torch_dtype` is deprecated! Use `dtype` instead!
+44.8s 70 
+44.8s 71 `torch_dtype` is deprecated! Use `dtype` instead!
+61.1s 72 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+61.1s 73 I0000 00:00:1794149851.487216      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+61.3s 74 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+61.3s 75 I0000 00:00:1794149851.487216      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+61.3s 76 
+61.3s 77 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+61.3s 78 I0000 00:00:1794149851.487216      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+187.0s 79 Cached deterministic generations: 0
+187.0s 80 Loaded one model and LMFE constrained JSON backend: Qwen/Qwen2.5-7B-Instruct
+187.0s 81 Loaded 100 cases: {3: 79, 4: 21}
+187.0s 82 Completed case-level records available for resume: 0
+187.0s 83 The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+187.0s 84 
+187.0s 85 The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+1331.6s 86 Completed cases: 2 / 100 | latest wall seconds: 717.3 | latest uncached generations: 51 | memory: {'rss_gb': 3.069, 'ram_available_gb': 29.879, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.979}
+2619.2s 87 Completed cases: 4 / 100 | latest wall seconds: 556.1 | latest uncached generations: 39 | memory: {'rss_gb': 3.072, 'ram_available_gb': 29.897, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 9.111}
+4500.5s 88 Completed cases: 6 / 100 | latest wall seconds: 692.5 | latest uncached generations: 42 | memory: {'rss_gb': 3.077, 'ram_available_gb': 29.893, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.704}
+6319.7s 89 Completed cases: 8 / 100 | latest wall seconds: 1194.8 | latest uncached generations: 67 | memory: {'rss_gb': 3.079, 'ram_available_gb': 29.889, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 10.187}
+7795.1s 90 Completed cases: 10 / 100 | latest wall seconds: 752.6 | latest uncached generations: 47 | memory: {'rss_gb': 3.082, 'ram_available_gb': 29.889, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 9.163}
+9352.2s 91 Completed cases: 12 / 100 | latest wall seconds: 664.9 | latest uncached generations: 46 | memory: {'rss_gb': 3.081, 'ram_available_gb': 29.882, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.731}
+11534.3s 92 Completed cases: 14 / 100 | latest wall seconds: 1351.7 | latest uncached generations: 74 | memory: {'rss_gb': 3.082, 'ram_available_gb': 29.894, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 10.438}
+13156.3s 93 Completed cases: 16 / 100 | latest wall seconds: 752.9 | latest uncached generations: 46 | memory: {'rss_gb': 3.083, 'ram_available_gb': 29.896, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.911}
+14775.7s 94 Completed cases: 18 / 100 | latest wall seconds: 706.3 | latest uncached generations: 39 | memory: {'rss_gb': 3.082, 'ram_available_gb': 29.884, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.824}
+17168.2s 95 Completed cases: 20 / 100 | latest wall seconds: 1578.9 | latest uncached generations: 79 | memory: {'rss_gb': 3.083, 'ram_available_gb': 29.891, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 10.26}
+18495.9s 96 Completed cases: 22 / 100 | latest wall seconds: 624.9 | latest uncached generations: 39 | memory: {'rss_gb': 3.083, 'ram_available_gb': 29.889, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.907}
+20557.0s 97 Completed cases: 24 / 100 | latest wall seconds: 611.7 | latest uncached generations: 41 | memory: {'rss_gb': 3.084, 'ram_available_gb': 29.898, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.929}
+22504.6s 98 Completed cases: 26 / 100 | latest wall seconds: 1247.5 | latest uncached generations: 68 | memory: {'rss_gb': 3.086, 'ram_available_gb': 29.886, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 10.047}
+23961.9s 99 Completed cases: 28 / 100 | latest wall seconds: 790.0 | latest uncached generations: 53 | memory: {'rss_gb': 3.085, 'ram_available_gb': 29.884, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.8}
+25235.3s 100 Completed cases: 30 / 100 | latest wall seconds: 768.9 | latest uncached generations: 54 | memory: {'rss_gb': 3.085, 'ram_available_gb': 29.884, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 9.097}
+26763.7s 101 Completed cases: 32 / 100 | latest wall seconds: 770.6 | latest uncached generations: 51 | memory: {'rss_gb': 3.085, 'ram_available_gb': 29.874, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 9.054}
+28265.9s 102 Completed cases: 34 / 100 | latest wall seconds: 734.1 | latest uncached generations: 56 | memory: {'rss_gb': 3.086, 'ram_available_gb': 29.872, 'gpu_alloc_gb': 5.567, 'gpu_peak_gb': 8.712}
+29004.0s 103 Stopping cleanly after 35 new questions this session. Save response_cache_v13_1_4.jsonl and per_question_progress_v13_1_4.jsonl, then resume.
+29004.0s 104 RUNTIME PROFILE: {'n_cases': 35, 'new_generations': 1824, 'cache_hits': 4592, 'total_case_wall_s': 28783.306111498994, 'average_case_wall_s': 822.3801746142569, 'extrapolated_final_case_wall_hours': 22.843893739284916, 'warning': 'Uncertain extrapolation: model load/dev overhead, caching, LMFE and dataset mix alter runtime; observed case time only.'}
+29004.7s 105 PARTIAL GENERATION QUALITY:
+29004.7s 106 role  generations  invalid_rate  token_limit_rate
+29004.7s 107 answer          455         0.000               0.0
+29004.7s 108 extract          111         0.018               0.0
+29004.7s 109 extract_retry          217         0.014               0.0
+29004.7s 110 full_context           35         0.000               0.0
+29004.7s 111 merge          259         0.000               0.0
+29004.7s 112 merge_repair          149         0.000               0.0
+29004.7s 113 plan_k3           30         0.000               0.0
+29004.7s 114 plan_k4            8         0.000               0.0
+29004.7s 115 replan_k4            1         0.000               0.0
+29004.7s 116 verify          115         0.000               0.0
+29004.7s 117 verify_nocompat          115         0.000               0.0
+29004.7s 118 vf_merge_repair           72         0.000               0.0
+29004.7s 119 vf_source          181         0.000               0.0
+29004.7s 120 vf_verify           76         0.000               0.0
+29004.7s 121 Session stopped early: comparison analysis skipped. Save response_cache_v13_1_4.jsonl and per_question_progress_v13_1_4.jsonl, attach them as inputs, and rerun to continue.
+29011.1s 122 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+29011.1s 123 cells[i][c] = re.sub('\\\\\|', '|', cell)
+29011.2s 124 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+29011.2s 125 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+29012.0s 126 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+29012.1s 127 [NbConvertApp] Writing 449507 bytes to __notebook__.ipynb
+29014.8s 128 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+29016.0s 129 [NbConvertApp] Writing 1334561 bytes to __results__.html

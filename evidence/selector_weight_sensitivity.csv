@@ -1,0 +1,16 @@
+variant,n_questions,same_pick,agreement_pct
+baseline_reconstruction,100,100,100.0
+novelty_uncertainty_0.5_0.5,100,100,100.0
+novelty_uncertainty_0.9_0.1,100,100,100.0
+local_risk_0.30,100,99,99.0
+local_risk_0.70,100,98,98.0
+non_overlap_0.05,100,99,99.0
+non_overlap_0.45,100,100,100.0
+non_coverage_0.05,100,99,99.0
+non_coverage_0.45,100,97,97.0
+exposure_0.8,100,100,100.0
+exposure_1.2,100,100,100.0
+exposure_0.0,100,96,96.0
+cost_exponent_0.8,100,100,100.0
+cost_exponent_1.2,100,100,100.0
+cost_exponent_0.0,100,100,100.0
