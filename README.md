@@ -1,15 +1,6 @@
 # Budget-Aware Merge Verification in LLM Reasoning Systems
 
-This repository contains the research-paper source, supplementary implementation materials and archived experimental evidence.
-
-## Main paper
-
-- `main.pdf` — compiled paper; the title and author block appear at the top of page 1.
-- `main.tex` — complete LaTeX source.
-- `references.bib` and `ieee_references.tex` — bibliography sources; every cited reference has a publisher, DOI or preprint link.
-- `figures/` — figures included by the LaTeX source (`cost_accuracy.pdf`, `budget_sensitivity.pdf`).
-
-The main paper is 10 pages, from the title and abstract through the conclusion. Two IEEE reference pages and a three-page reproducibility and prompt appendix follow, for 15 pages in total.
+The paper itself is submitted separately as a PDF; this repository holds the implementation, prompts, schemas and archived evidence that support it.
 
 ## Supplement and evidence
 
@@ -26,10 +17,6 @@ The main paper is 10 pages, from the title and abstract through the conclusion. 
 ## Answer-flip labels
 
 The 22 answer-flip cases were labelled by the author, who inspected the archived root-join traces and source excerpts for every case. An initial AI-assisted draft coding (ChatGPT) was used as a starting point; every final label and rationale was checked, and where necessary changed, by the author. These are single-annotator, outcome-selected labels, not independent gold annotation or a prevalence estimate.
-
-## Compile the paper
-
-Use pdfLaTeX in Overleaf or locally. Compile `main.tex` twice so that cross-references and bibliography links resolve. The source uses the figures in `figures/` and the IEEE bibliography in `ieee_references.tex`.
 
 ## Reproduce the offline robustness checks
 
