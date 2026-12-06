@@ -1,0 +1,7 @@
+policy,accepted,no_action_not_incompatible,repair_merge_unverified
+check_all_noreplan,19,0,202
+check_all_noreplan_confirmed,14,206,1
+check_all_noreplan_nocompat,22,0,199
+check_all_noreplan_nocompat_confirmed,15,203,3
+sel_combined_noreplan,11,0,89
+sel_combined_noreplan_confirmed,11,89,0

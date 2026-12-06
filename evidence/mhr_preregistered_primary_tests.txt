@@ -1,0 +1,4 @@
+test,comparison,n,delta,ci_lo,ci_hi,ours_better_questions,baseline_better_questions,p_two_sided,p_holm,significant_holm_0.05
+P1,sel_combined@0.5 vs mean of random seeds@0.5,100,-0.0033333333333333314,-0.07,0.05666666666666667,9,11,1.0,1.0,False
+P2,check_all_noreplan vs rules_only,100,0.0,-0.09,0.09,11,11,1.0,1.0,False
+P3,check_all_noreplan vs check_all_noreplan_nocompat,100,0.02,-0.04,0.08,6,4,0.7568121593920304,1.0,False

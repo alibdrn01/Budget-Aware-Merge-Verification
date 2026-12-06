@@ -1,0 +1,4 @@
+comparison,a,b,n,delta,p_two_sided,ci95_low_unadjusted,ci95_high_unadjusted,p_holm,reject_0_05
+P1,combined_50,random_mean,50,0.0,1.0,0.0,0.0,1,False
+P2,exhaustive,dag_calculator,50,0.0,1.0,0.0,0.0,1,False
+P3,exhaustive,exhaustive_no_compat,50,0.0,1.0,0.0,0.0,1,False

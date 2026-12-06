@@ -1,0 +1,60 @@
+{
+  "gap": "marginal value of selective noncontradictory merge-compatibility checking beyond strong local, contract-aware verification",
+  "unit": "merge node inside an LLM-generated constrained evidence-aggregation DAG",
+  "planner_reused_across_arms": true,
+  "max_replans": 1,
+  "max_repairs_per_join": 1,
+  "budget": "at 50 percent: exactly ONE selected join out of 2 or 3; not token-matched",
+  "primary_comparison": "artifact-only exact-match: sel_combined vs 3-seed random mean at one join check per 3/4-source question",
+  "primary_answer_protocol": "Final DAG artifact only; warning flags omitted from primary answer prompt",
+  "secondary_answer_protocol": "Same DAG artifact with unresolved-warning channel; report abstention and answered-only accuracy",
+  "cost_accounting": "Primary logical tokens exclude additional warning-aware outcome generation; secondary evaluation cost exported separately",
+  "secondary": "sel_combined vs merge-risk only; all-check; same-planner rules-only; VF reconstruction",
+  "local_experts": "one shared Qwen2.5-7B-Instruct with distinct prompts, not trained expert models",
+  "replanning": "V13: only for an incompatible plan_defect verdict (never unknown, never for missing cross-article citations); LLM proposes a DAG under a per-question schema; Python validates; max one accepted revision",
+  "v13_1_changes": [
+    "compatibility-disabled verifier ablation on the same joins (no replanning)",
+    "per-flag checklist attribution linked to fixes and harms"
+  ],
+  "v13_changes": [
+    "checklist verifier with Python escalation only",
+    "safe replan gate",
+    "no-replan ablation arms",
+    "selection component diagnostics",
+    "per-question planner schema and failure codes"
+  ],
+  "causal_hypothesis": "requires join-level annotation and controlled error propagation; score heuristics are uncalibrated",
+  "verimap_baseline": "VF-inspired dynamic reconstruction; not official authors code; different retry/replanning specifics",
+  "dev_headroom": "20 DISJOINT development questions: low-headroom flag only uses wrong-to-correct repairs; harms and wording changes separately reported; exploratory, not a power analysis",
+  "resume": "Completed-question progress JSONL and response cache; both must be restored between Kaggle sessions. Safe LF boundary added before appending to a truncated tail.",
+  "output_provenance": "Final answer depends on root DAG summary only, not raw source docs; source loss is a ceiling",
+  "main_paper": "https://aclanthology.org/2026.eacl-long.353/",
+  "v13_1_4_changes": [
+    "FROZEN V13.1.3 verifier/prompts/selector/weights/split for the single final run",
+    "pre-declared SECONDARY incompatible-only recovery arms (*_confirmed); same checked joins",
+    "pre-registered primary family P1-P3, paired sign-flip permutation p, Holm correction",
+    "final mode skips the completed development diagnostic"
+  ],
+  "preregistered_primary": {
+    "P1": "sel_combined@0.5 vs mean of 3 random seeds@0.5 (exact match)",
+    "P2": "check_all_noreplan vs rules_only (exact match)",
+    "P3": "check_all_noreplan vs check_all_noreplan_nocompat (exact match)",
+    "alpha": 0.05,
+    "correction": "Holm over P1-P3",
+    "n": "100 held-out questions fixed before running"
+  },
+  "v13_1_3_changes": [
+    "deterministic sentence-aware passage segmentation, ID-only evidence selection",
+    "Python validates source passage IDs but not semantic entailment",
+    "model contradictions remain provisional until independently evaluated",
+    "900-character mid-sentence summary truncation blocks automatic compatible verdict",
+    "unchanged full-vs-nocompat comparison"
+  ],
+  "v13_1_2_changes": [
+    "per-claim quoted evidence audit with Python exact-quote check",
+    "missing or unverifiable citations fail closed to unknown",
+    "compatibility-disabled ablation preserved",
+    "same evidence audit for full and no-compat"
+  ],
+  "dataset": "https://huggingface.co/datasets/yixuantt/MultiHopRAG"
+}

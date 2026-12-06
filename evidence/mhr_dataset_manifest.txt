@@ -1,0 +1,25 @@
+{
+  "qa_path": "/root/.cache/huggingface/hub/datasets--yixuantt--MultiHopRAG/snapshots/71ac0d0bd1f951d2d6b70311f7d2ae404e1ffa82/MultiHopRAG.json",
+  "corpus_path": "/root/.cache/huggingface/hub/datasets--yixuantt--MultiHopRAG/snapshots/71ac0d0bd1f951d2d6b70311f7d2ae404e1ffa82/corpus.json",
+  "qa_sha256": "03cfb4926461f868684903aadc8024447bdda5bb3f6804741424cce338515bff",
+  "corpus_sha256": "20b61b5ab84de84a927420c5d265b7ec8d859ae49980699958a787ade9e4d28f",
+  "qa_rows": 2556,
+  "corpus_rows": 609,
+  "usable": 1086,
+  "rejections": {
+    "not_3_to_4_evidence": 1079,
+    "excluded_question_type": 301
+  },
+  "repository": "yixuantt/MultiHopRAG",
+  "retrieval": "oracle gold evidence titles; no learned retriever",
+  "splitting": "seeded type-interleaved shuffle; normalized questions deduplicated; development/test disjoint",
+  "ambiguous_evidence_examples": [],
+  "test_slice": [
+    30,
+    130
+  ],
+  "pilot_slice": [
+    20,
+    30
+  ]
+}

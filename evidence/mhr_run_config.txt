@@ -1,0 +1,32 @@
+{
+  "RUN_MODE": "final",
+  "MODEL_ID": "Qwen/Qwen2.5-7B-Instruct",
+  "MODEL_REVISION": "",
+  "LOAD_4BIT": true,
+  "SEED": 2026,
+  "PILOT_TEST_N": 10,
+  "FINAL_TEST_N": 100,
+  "DEV_N": 20,
+  "BUDGETS": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "RANDOM_REPS": 3,
+  "MAX_REPLANS": 1,
+  "MAX_REPAIRS_PER_JOIN": 1,
+  "MAX_VF_RETRIES": 2,
+  "MAX_SOURCE_RETRIES_PER_DOC": 1,
+  "ANNOTATION_SAMPLE_N": 160,
+  "RUN_DEV_HEADROOM": false,
+  "RUN_VF_BASELINE": true,
+  "RUN_FULL_CONTEXT": true,
+  "RUN_FIXED_DAG_ABLATION": false,
+  "PRIMARY_BUDGET": 0.5,
+  "RUN_NOREPLAN_ABLATION": true,
+  "ALLOW_REPLAN_ON_UNKNOWN": false,
+  "RUN_NOCOMPAT_ABLATION": true,
+  "RUN_FROZEN_CHALLENGE": true,
+  "RUN_CONFIRMED_ONLY_ARMS": true,
+  "SKIP_DEV_IN_FINAL": true
+}

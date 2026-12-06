@@ -1,0 +1,9 @@
+{
+  "n_cases": 100,
+  "new_generations": 5130,
+  "cache_hits": 13002,
+  "total_case_wall_s": 80596.25753031799,
+  "average_case_wall_s": 805.96257530318,
+  "extrapolated_final_case_wall_hours": 22.38784931397722,
+  "warning": "Uncertain extrapolation: model load/dev overhead, caching, LMFE and dataset mix alter runtime; observed case time only."
+}

@@ -1,0 +1,2 @@
+a58a7ac43c2f703628d36d10da49a73de1fb902204110760172d98159d3c4560  notebooks/v13-1-4-final-session-4.ipynb
+9fa9fe5158e9c5de42cf4d4a2db415c402b955d5d15ddf5c417059c1bc29f638  notebooks/v14-2-math-gsm8k-final.ipynb

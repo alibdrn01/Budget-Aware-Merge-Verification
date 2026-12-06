@@ -1,0 +1,5 @@
+other,exact_selection_match,jaccard,near_duplicate_policy_warning
+sel_local_risk,0.86,0.86,True
+sel_merge_risk,0.89,0.89,True
+sel_random,0.43,0.43,False
+sel_structure,0.99,0.99,True
