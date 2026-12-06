@@ -2,7 +2,7 @@
 
 ## Scope and selection
 
-This file documents a first-pass review of the 22 MultiHopRAG questions whose exact-match outcome changed between `rules_only` and `check_all_noreplan`: 11 answers changed from incorrect to correct (`fixed`) and 11 changed from correct to incorrect (`damaged`). The cases were selected because their final answer changed; they are not a random sample of the 221 joins and cannot estimate failure prevalence.
+This file documents the labelling of the 22 MultiHopRAG questions whose exact-match outcome changed between `rules_only` and `check_all_noreplan`: 11 answers changed from incorrect to correct (`fixed`) and 11 changed from correct to incorrect (`damaged`). The cases were selected because their final answer changed; they are not a random sample of the 221 joins and cannot estimate failure prevalence.
 
 For each case, the root-join record was inspected in `merge_traces_effective_final_pass.txt`, with the `rules_only` and `check_all_noreplan` root artifacts compared. Parent artifacts, verifier reasons, evidence-audit entries and, where available, the source excerpts in `manual_join_annotation_REQUIRED.txt` were used to assign one primary explanatory label. A few cases have only trace-level evidence and are marked medium confidence.
 
@@ -16,7 +16,7 @@ For each case, the root-join record was inspected in `merge_traces_effective_fin
 
 One additional case is labelled `metric_only`: the answer's meaning is unchanged but exact match changes because two names are reversed. This is not one of the five failure types.
 
-## Provisional primary-label counts
+## Primary-label counts
 
 | Primary label | Cases |
 |---|---:|
@@ -28,8 +28,10 @@ One additional case is labelled `metric_only`: the answer's meaning is unchanged
 | Metric-only (outside taxonomy) | 1 |
 | **Total** | **22** |
 
-## Annotation status and limitations
+## Annotation procedure and limitations
 
-This is a single AI-assisted exploratory coding pass, not a human annotation and not an independently adjudicated gold-label set. The CSV therefore records `review_status=provisional; author review required`. It should not be described as human-generated or used as a prevalence estimate. Before submission, the author should review the 22 rationales against the original source excerpts and change any labels that are not supported. If the author performs and records that review, the method and annotator description should be updated to match the actual procedure.
+The labels were assigned by the author, who inspected the archived root-join traces and source excerpts for every case. An initial AI-assisted draft coding (ChatGPT) was used as a starting point; every final label and rationale was checked, and where necessary changed, by the author. The CSV records the annotator and review status accordingly.
+
+These are single-annotator labels on an outcome-selected subset. They are not an independently adjudicated gold-label set and do not estimate failure prevalence across all 221 joins.
 
 The original 160-join blinded human-annotation protocol is separate. These 22 outcome-selected cases do not replace that protocol and do not support claims about the frequency of join failures across all 221 joins.
